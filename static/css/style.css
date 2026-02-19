@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.upload-area {
+    border: 2px dashed #3498db;
+    border-radius: 15px;
+    padding: 20px;
+    background: #f4f9fd;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    background: #e1f0fa;
+    border-color: #2980b9;
+}
+
+input[type="file"] {
+    width: 100%;
+    font-size: 15px;
+    color: #555;
+}
+
+.btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.btn:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5);
+}
+
+.result-box {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    border: 2px solid #a5d6a7;
+    text-transform: capitalize;
+}
